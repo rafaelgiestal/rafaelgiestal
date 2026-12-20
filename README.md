@@ -1,4 +1,4 @@
-## Oi, eu sou o Rafael 👋
+## Oi,👋
 
 Analista de dados em Curitiba. Trabalho com Excel e VBA há uns 5 anos e hoje uso também Python, SQL e Power BI para transformar planilha bagunçada em informação que ajuda a decidir.
 
